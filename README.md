@@ -1,6 +1,6 @@
 # Editor
 
-Editor de vídeo desktop em Tauri 2 + React + WebCodecs. Windows primeiro.
+Editor de vídeo desktop em Tauri 2 + React + WebCodecs.
 
 Estado atual: **Fase 1, antes do Portão 0.** O app abre na tela da prova técnica,
 que mede se o pipeline de vídeo (decodificar 4K com hardware, compor em WebGL2 e
